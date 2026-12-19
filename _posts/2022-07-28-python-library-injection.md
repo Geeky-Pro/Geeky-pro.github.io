@@ -15,11 +15,11 @@ image:
 ## Table of contents
 
 <!--ts-->
-* [Introduction](##Introduction)
-* [Safelibrary.py](##Safelibrary.py)
-* [LibraryInjection.py](##LibraryInjection.py)
-* [Execution](##Execution)
-* [References](##References)
+* [Introduction](#introduction)
+* [Safelibrary.py](#safelibrarypy)
+* [LibraryInjection.py](#libraryinjectionpy)
+* [Execution](#execution)
+* [References](#references)
 
 <!--te-->
 

@@ -15,18 +15,18 @@ image:
 ## Table of contents
 
 <!--ts-->
-* [Introduction](##Introduction)
-* [Write a PDF file](##Write-a-PDF-file)
-* [PDF Injection](##PDF-Injection)
-	* [XSS](###XSS)
-		* [Alert Box](####Alert-Box)
-		* [Stealing Credentials](####Stealing-Credentials)
-		* [Open Malicious Link](####Open-Malicious-Link)
-	* [RCE](###RCE)
-* [PDF analysis](##PDF-analysis)
-	* [Peepdf](###Peepdf)
-	* [pdf-parser](###pdf-parser)
-* [References](##References)
+* [Introduction](#introduction)
+* [Write a PDF file](#write-a-pdf-file)
+* [PDF Injection](#pdf-injection)
+	* [XSS](#xss)
+		* [Alert Box](#alert-box)
+		* [Stealing Credentials](#stealing-credentials)
+		* [Open Malicious Link](#open-malicious-link)
+	* [RCE](#rce)
+* [PDF analysis](#analyze-malicious-pdfs)
+	* [Peepdf](#peepdf)
+	* [pdf-parser](#pdf-parser)
+* [References](#references)
 
 <!--te-->
 
@@ -307,7 +307,7 @@ As we can see there is one object with javascript code at object [3].
 
 To extract this object we can use another tool called pdf-parser. 
 
-### [pdf-parser](http://didierstevens.com/files/software/pdf-parser_V0_6_4.zip){:target="_blank" rel="noopener"}
+### [pdf-parser](https://didierstevens.com/files/software/pdf-parser_V0_6_4.zip){:target="_blank" rel="noopener"}
 
 We know the file name and the object number, so provide them as arguments to pdf-parser.
 
@@ -324,7 +324,7 @@ There are so many arguments that will leave them to you to discover like -f to p
 - [PDF - Mess With The Web](https://www.youtube.com/watch?v=WQsDpYnJT6A&ab_channel=OWASPFoundation){:target="_blank" rel="noopener"}
 - [Familiarity with the Acrobat JavaScript environment](https://acrobatusers.com/tutorials/popup_windows_part1/#:~:text=The%20first%20argument%20to%20app,displays%20a%20text%20input%20box){:target="_blank" rel="noopener"}
 - [The PDF invoice that phished you](https://blog.reversinglabs.com/blog/the-pdf-invoice-that-phished-you){:target="_blank" rel="noopener"}
-- [adobe-acrobat-javascript-action](http://blog.weston-fl.com/adobe-acrobat-javascript-action-to-launch-external-media-player/){:target="_blank" rel="noopener"}
+- [adobe-acrobat-javascript-action](https://blog.weston-fl.com/adobe-acrobat-javascript-action-to-launch-external-media-player/){:target="_blank" rel="noopener"}
 - [Malicious PDFs Revealing the Techniques Behind the Attacks](https://forums.hardwarezone.com.sg/threads/din-know-pdf-so-dangerous-one-can-actually-execute-malicious-code.6587298/){:target="_blank" rel="noopener"}
 - [Analyze Malicious PDFs](https://www.youtube.com/watch?v=AzXf7GV0jew&ab_channel=Intezer){:target="_blank" rel="noopener"}
 - [PDF_analysis](https://github.com/zbetcheckin/PDF_analysis){:target="_blank" rel="noopener"}

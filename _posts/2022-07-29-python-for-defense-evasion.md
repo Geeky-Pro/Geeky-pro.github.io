@@ -15,10 +15,10 @@ image:
 ## Table of contents
 
 <!--ts-->
-* [Introduction](##Introduction)
-* [Create-files-with-alternate-data-stream](##Create-files-with-alternate-data-stream)
-* [Execution](##Execution)
-* [References](##References)
+* [Introduction](#introduction)
+* [Create-files-with-alternate-data-stream](#create-files-with-alternate-data-stream)
+* [Execution](#execution)
+* [References](#references)
 
 <!--te-->
 

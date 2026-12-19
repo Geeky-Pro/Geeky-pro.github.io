@@ -12,10 +12,10 @@ image:
 ## Table of contents
 
 <!--ts-->
-* [Introduction](##Introduction)
-* [Scapy-Overview](##Scapy-Overview)
-* [Snort-Rule](##Snort-Rule)
-* [References](##References)
+* [Introduction](#introduction)
+* [Scapy-Overview](#scapy-overview)
+* [Snort-Rule](#snort-rule)
+* [References](#references)
 
 <!--te-->
 
