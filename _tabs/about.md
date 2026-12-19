@@ -5,7 +5,7 @@ order: 5
 
 # Hussein Tarboosh Alselwi
 
-SOC Analyst at **Deep Safer** in Sana'a, Yemen, working on security monitoring, alert triage, threat detection, and incident response. I also teach practical Cyber Operations and Cloud Security (AWS) labs at the National University.
+SOC Analyst based in Sana'a, Yemen. At **Deep Safer** (July 2024 – September 2026) I worked on security monitoring, alert triage, threat detection, and incident response. I also teach practical Cyber Operations and Cloud Security (AWS) labs at the National University.
 
 My background combines three angles on the same systems:
 
